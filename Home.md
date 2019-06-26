@@ -1,4 +1,3 @@
 Welcome to the HolBA wiki!
 
-* [HolBA Tutorial](https://github.com/kth-step/HolBA/wiki/HolBA-Tutorial)
-* Dependency graphs
+Please use the links in the sidebar to explore its content.
