@@ -40,7 +40,7 @@ We provide an introductory VM for SCAM-V (Validation of Abstract Side-Channel Mo
 ## VM image
 * SHA256: `c3325cacf70b90b8f8b91ff7dbab76103c35f9ed2f11220b709939ffc34f11a7`
 * [mirror1](https://people.kth.se/~lindnera/scamv/SCAMV_VM_v2.ova)
-* mirror2
+* [mirror2](https://kth.box.com/shared/static/whq92r8rxqrsk90o4iqzlr9gmyeopk7s.ova)
 
 ### Image parameters
 - VM type: VirtualBox (.ova)
