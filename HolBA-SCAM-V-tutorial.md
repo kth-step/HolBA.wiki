@@ -38,7 +38,7 @@ We provide an introductory VM for SCAM-V (Validation of Abstract Side-Channel Mo
   - https://github.com/kth-step/EmbExp-Logs/blob/master/README.md
 
 ## VM image
-* SHA256: `abc`
+* SHA256: `c3325cacf70b90b8f8b91ff7dbab76103c35f9ed2f11220b709939ffc34f11a7`
 * mirror1
 * mirror2
 
